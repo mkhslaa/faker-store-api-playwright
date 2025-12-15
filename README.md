@@ -1,0 +1,1 @@
+# faker-store-api-playwright
