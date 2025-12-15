@@ -1,0 +1,31 @@
+{
+  "name": "faker-store-api-playwright",
+  "version": "1.0.0",
+  "description": "Faker Store API Playwright Framework",
+  "scripts": {
+    "clean:results": "rimraf test-results && shx mkdir -p test-results",
+    "test:e2e": "cross-env CI=1 PW_VIDEO=retain-on-failure PW_SCREENSHOT=only-on-failure playwright test --config=playwright.config.ts --workers=1 --project=chromium",
+    "test:e2e:report": "playwright show-report test-results/playwright/html-report",
+    "typecheck:e2e": "tsc -p tsconfig.e2e.json --noEmit"
+  },
+  "author": "Manjeet Khalsa",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.1",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.3.3",
+    "cross-env": "^7.0.3",
+    "dotenv": "^17.2.3",
+    "esbuild": "^0.23.0",
+    "prettier": "^3.6.2",
+    "rimraf": "^6.0.1",
+    "shx": "^0.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
